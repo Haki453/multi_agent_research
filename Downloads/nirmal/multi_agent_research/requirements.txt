@@ -1,0 +1,24 @@
+# LangChain core and OpenAI integration
+langchain-core>=0.1.0
+langchain-openai>=0.1.0
+
+# LangGraph for workflow orchestration
+langgraph>=0.1.0
+
+# OpenAI API client
+openai>=0.27.0
+
+# Python typing utilities
+typing-extensions>=4.0.0
+
+# Optional: if you use Jupyter or IPython for testing
+ipython>=8.0.0
+
+# For datetime handling
+python-dateutil>=2.8.2
+
+# JSON utilities (built-in, but sometimes used for extended functionality)
+jsonschema>=4.0.0
+
+# If you want to print rich outputs in terminal
+rich>=13.0.0
